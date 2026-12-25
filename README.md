@@ -9,13 +9,15 @@
 Loopwire is a real-time chat application with JWT authentication, room management, and
 presence/typing indicators, backed by a Kong API Gateway routing to independent auth and
 chat microservices. This repo is the frontend client; it talks to a separate backend
-project (auth service, chat service, Postgres, Kafka) over REST and WebSockets.
+project over REST and WebSockets: [auth-service](https://github.com/ahmednasser111/auth-service),
+[chat-service](https://github.com/ahmednasser111/chat-service) and the
+[Kong gateway](https://github.com/ahmednasser111/microservices-project).
 
 ## Features
 
 ### Authentication & Security
 
-- JWT-based authentication via Kong Gateway
+- JWT-based authentication, checked by the auth and chat services
 - Secure user registration and login
 - Protected routes and API endpoints
 - Rate limiting and request validation
@@ -43,7 +45,6 @@ project (auth service, chat service, Postgres, Kafka) over REST and WebSockets.
 ### Performance & Scalability
 
 - Kong Gateway for API management
-- Load balancing and monitoring
 - Microservices architecture
 
 ## Tech Stack
@@ -287,7 +288,7 @@ pnpm build
 
 ## License
 
-MIT License — see the [LICENSE](LICENSE) file for details.
+MIT License.
 
 ## Contact
 
